@@ -14,9 +14,9 @@ Criando interfaces intuitivas, acessíveis e centradas na experiência do usuár
 
 ## 👩🏽‍💻 Sobre mim
 
-🎓 Estudando Web Design na FIAP  
-🌱 Aprendendo React Native e desenvolvimento mobile  
-🚀 Desenvolvendo projetos acadêmicos e pessoais  
+🎓 Formada em Web Design na FIAP  
+🌱 Aprendendo React Native, Next.js e desenvolvimento mobile  
+🚀 Desenvolvendo projetos pessoais  
 💜 Interessada em UX/UI, Front-end e Acessibilidade
 
 ---
